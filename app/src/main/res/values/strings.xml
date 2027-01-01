@@ -1,3 +1,4 @@
 <resources>
     <string name="app_name">DemoStore</string>
+    <string name="catalog_coming_soon">The product catalog is coming soon.</string>
 </resources>
