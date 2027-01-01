@@ -46,6 +46,7 @@ fun DemoStoreTheme(
         }
 
         darkTheme -> DarkColorScheme
+
         else -> LightColorScheme
     }
 

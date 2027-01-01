@@ -39,6 +39,10 @@ android {
     }
 }
 
+ktlint {
+    version = "1.8.0"
+}
+
 dependencies {
     implementation(platform(libs.androidx.compose.bom))
     implementation(libs.androidx.activity.compose)
