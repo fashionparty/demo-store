@@ -9,6 +9,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.material3.Scaffold
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.res.stringResource
+import io.github.fashionparty.demostore.ui.catalog.ProductListScreen
 import io.github.fashionparty.demostore.ui.components.MessageContent
 import io.github.fashionparty.demostore.ui.theme.DemoStoreTheme
 
@@ -18,13 +19,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         setContent {
             DemoStoreTheme {
-                Scaffold(modifier = Modifier.fillMaxSize()) { innerPadding ->
-                    MessageContent(
-                        title = stringResource(R.string.app_name),
-                        description = stringResource(R.string.catalog_coming_soon),
-                        modifier = Modifier.padding(innerPadding)
-                    )
-                }
+                ProductListScreen()
             }
         }
     }
